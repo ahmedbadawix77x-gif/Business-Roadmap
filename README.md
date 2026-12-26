@@ -20,10 +20,9 @@
 ## المسار في سطر واحد
 
 ```
-1. الشركة بتشتغل إزاي  →  2. الاستراتيجية  →  3. التسويق  →  4. البيع والتفاوض
-        →  5. العمليات والتسليم  →  6. المحاسبة والتمويل  →  7. الناس والإدارة
-        →  8. المنتج  →  9. شغلك الخاص (تسعير وعروض وعملاء)  →  10. الداتا في البزنس
-        →  11. لغة البزنس والمصطلحات
+1 Business basics  ->  2 Strategy  ->  3 Marketing  ->  4 Sales & negotiation
+   ->  5 Operations & delivery  ->  6 Finance & accounting  ->  7 People & management
+   ->  8 Product  ->  9 Your own business  ->  10 Business analytics  ->  11 Vocabulary
 ```
 
 | # | المرحلة | هتقدر تعمل إيه بعدها | الوقت التقريبي |
