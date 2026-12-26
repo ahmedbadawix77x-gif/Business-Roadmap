@@ -1,428 +1,613 @@
-# Business Roadmap
+<div align="center">
 
-خريطة طريق مجانية بالكامل لفهم عالم البزنس: الشركة بتشتغل إزاي من أول الفكرة لحد الفلوس، والكلام اللي بيتقال في أي اجتماع بزنس، وفين مكان الشخص التقني في الصورة، وإزاي تدير شغلك الصغير بنفسك (تسعير، عروض، عملاء).
+# 🧭 Business Roadmap
 
-مفيش أي حاجة هنا بفلوس. مفيش كورس محتاج كارت، ولا اشتراك، ولا شهادة مدفوعة. كل مصدر اتفتح واتأكد إنه شغال ومجاني (آخر مراجعة: ديسمبر 2026).
+**خريطة عالم البزنس: من «الشركة بتشتغل إزاي؟» لحد ما تدير شغلك بنفسك.**
 
----
+كل موضوع فيه أكتر من شرح، مرتّب من الأسهل للأعمق. اللي مش فهمته من الأول، هتفهمه من التاني.
 
-## ليه الخريطة دي
+![cost](https://img.shields.io/badge/cost-100%25_free-2ea44f?style=flat-square)
+![links](https://img.shields.io/badge/links-125_checked-1f6feb?style=flat-square)
+![topics](https://img.shields.io/badge/topics-36-8957e5?style=flat-square)
+![language](https://img.shields.io/badge/language-Arabic_%2B_English-d29922?style=flat-square)
 
-معظم اللي بيدخل المجال التقني بيفهم الأدوات وبس، وبعدها بيلاقي نفسه في اجتماع مش فاهم ليه المشروع اتأجل، ولا ليه العميل مش عايز يدفع، ولا إيه معنى "الهامش قليل". الخريطة دي بتعالج الناقص ده في ترتيب منطقي: تفهم الأول الشركة كوحدة واحدة، بعدها كل وظيفة فيها، بعدها الفلوس، وأخيراً تشغيل شغلك الخاص.
-
-## إزاي تستخدمها
-
-1. **مرحلة واحدة كل مرة.** كل مرحلة فيها: الهدف، المصطلحات، 4 إلى 6 مصادر مجانية، وتمرين واحد. متعديش المرحلة غير لما تعمل التمرين.
-2. **التمرين أهم من الفيديوهات.** الفيديوهات بتديك اللغة، والتمرين بيديك الفهم. لو مش فاضي تعمل التمرين، يبقى متبدأش المرحلة.
-3. **عايز فلوس بسرعة؟** ابدأ بمرحلة 1 (أساسيات) وبعدها مرحلة 9 (شغلك الخاص) وبعدها ارجع للباقي بالترتيب. الترتيب الكامل أحسن للفهم، والاختصار ده أحسن للدخل السريع.
-4. **متشتريش حاجة.** لو مصدر طلب كارت أو تجربة مجانية بمدة، سيبه.
-
-## المسار في سطر واحد
-
-```
-1 Business basics  ->  2 Strategy  ->  3 Marketing  ->  4 Sales & negotiation
-   ->  5 Operations & delivery  ->  6 Finance & accounting  ->  7 People & management
-   ->  8 Product  ->  9 Your own business  ->  10 Business analytics  ->  11 Vocabulary
-```
-
-| # | المرحلة | هتقدر تعمل إيه بعدها | الوقت التقريبي |
-|---|---------|----------------------|----------------|
-| 1 | الشركة بتشتغل إزاي | تشرح أي شركة في صفحة: مين بيدفع، ليه، وإيه تكلفة الخدمة | 4–5 ساعات |
-| 2 | الاستراتيجية | تحدد مركزك وسط المنافسين وتقول ليه العميل يختارك | 3–4 ساعات |
-| 3 | التسويق | تبني عرض واضح وقناة تجيب بيها عميل محتمل | 5–6 ساعات |
-| 4 | البيع والتفاوض | تعمل محادثة بيع منظمة وتتفاوض على السعر | 4–5 ساعات |
-| 5 | العمليات والتسليم | تحوّل شغلك لعملية متكررة مش فوضى | 3–4 ساعات |
-| 6 | المحاسبة والتمويل | تقرا قائمة أرباح وتخسارة وتحسب نقطة التعادل | 6–8 ساعات |
-| 7 | الناس والإدارة | تفوّض وتتابع وتدّي فيدباك من غير مشاكل | 2–3 ساعات |
-| 8 | المنتج | تكتب مواصفات وتقيس نجاح أي حاجة تتبني | 3–4 ساعات |
-| 9 | شغلك الخاص | باكدجات وأسعار وعرض بيع وعقد وعميل بيدفع | 5–6 ساعات |
-| 10 | الداتا في البزنس | لوحة أرقام وتقرير شهري تبيعه كخدمة | 3–4 ساعات |
-| 11 | لغة البزنس | تتكلم في اجتماع بزنس من غير ما تتوه | مستمر |
+</div>
 
 ---
 
-# المراحل
+## 🧭 How to use this
 
-## 1. الشركة بتشتغل إزاي (Business Fundamentals)
+- **الوحدة هنا هي الموضوع، مش المرحلة.** كل مرحلة متقسمة لمواضيع صغيرة، وكل موضوع فيه 3–5 شروح لنفس الفكرة.
+- **ابدأ بالأسهل.** الترتيب جوه كل موضوع من 🟢 (بسيط) لـ🔴 (أعمق). لو الأول مش واضح، افتح اللي بعده، متعيدهوش.
+- **متفرجش على كل حاجة.** اختار شرح واحد لكل موضوع وامشي. الباقي يبقى بديل لو حبيت تعمّق.
+- **عايز فلوس بسرعة؟** ابدأ بمرحلة 1، بعدها مرحلة 9 (شغلك الخاص)، وبعدها ارجع للباقي بالترتيب.
+- **الوقت:** 6 أسابيع × 5–7 ساعات أسبوعياً.
+- **كل اللينكات مجانية بجد.** كل لينك اتفتح واتأكد إنه شغال ومجاني في ديسمبر 2026. مفيش تجربة بمدة، ولا كارت، ولا نسخة مدفوعة.
 
-**الهدف:** تفهم الشركة كوحدة واحدة: بتبيع قيمة لمين، وبتقدمها إزاي، وبتصرف عليها إزاي، ومين المسؤول عن إيه جوه.
+### 🔑 Legend
 
-**اللي هتفهمه:**
-- **Value proposition** (القيمة المعروضة): المشكلة اللي بتحلها، ومين اللي مستعد يدفع فيها.
-- **Business model** (نموذج العمل): إزاي الشركة بتكسب. مرة واحدة، اشتراك، عمولة، إعلانات، ترخيص.
-- **Value chain** (سلسلة القيمة): من المورد للتسليم للعميل، ومين بيضيف إيه.
-- **الوظايف الأساسية:** Marketing, Sales, Operations, Finance, People, Product. كل واحدة هدفها حاجة واحدة، وكلها بتتصادم على الوقت والفلوس.
-- **Cost structure** (هيكل التكلفة): تكلفة متغيرة (Variable) وثابتة (Fixed).
-
-**مصادر مجانية (English):**
-- **OpenStax, Introduction to Business** — كتاب جامعي كامل مجاني، PDF وأونلاين، من أول تعريف البزنس لحد الوظايف. اقرا الفصول 1 و2 و3 و16 بس في الأول. https://openstax.org/details/books/introduction-business
-- **Saylor Academy, BUS101 Introduction to Business** — كورس مرتب بموديولات واختبارات، نسخة منظمة من نفس المحتوى. https://learn.saylor.org/course/BUS101
-- **Open University, Starting your small business** — 8 ساعات مجانية، عملي ومباشر، مناسب لو ناوي تشتغل لنفسك. https://www.open.edu/openlearn/money-management/starting-your-small-business
-- **Y Combinator Startup School** — كورس مجاني كامل من YC، بيركز على الشركة من أول يوم. خد أول 3 دروس بس. https://www.startupschool.org/
-- **How to Start a Startup (Stanford, Sam Altman)** — محاضرات ستانفورد كاملة مجاناً على الموقع واليوتيوب. https://startupclass.samaltman.com/ · https://www.youtube.com/playlist?list=PL11qn6zM2Y3bMZdChxEqHKaCaKUjwItGL
-- **Strategyzer, Business Model Canvas** — قالب مجاني رسمي للـBusiness Model Canvas. https://www.strategyzer.com/library/the-business-model-canvas
-- **freeCodeCamp, Fundamentals of Finance & Economics for Businesses** — أساسيات الاقتصاد والفلوس في الشركة في كورس واحد. https://www.freecodecamp.org/news/fundamentals-of-finance-economics-for-businesses/
-
-**اعمل إيه بعدها:** اختار شركة حقيقية تعرفها (مطعم، مكتب تصميم، أو شركة زي Vercel) وارسم لها Business Model Canvas في صفحة واحدة: مين العميل، إيه القيمة، إزاي بتكسب، إيه أهم تكلفة، وإيه اللي بيخلي العميل يفضل. لو مش قادر تكمّل خانة، يبقى دي الحاجة اللي محتاج تفهمها.
+| الرمز | معناه |
+|---|---|
+| 🟢 🟡 🔴 | مستوى العمق: ابدأ من الأخضر |
+| 🎬 | فيديو على يوتيوب |
+| 🎓 | كورس مرتب بموديولات |
+| 📘 | كتاب أو مرجع كامل |
+| 📝 | شرح مكتوب أو مقال أو قالب |
+| 🎧 | بودكاست |
+| 🌐 | شرح بالعربي |
+| 🛠️ | أداة مجانية هتشتغل بيها |
 
 ---
 
-## 2. الاستراتيجية (Strategy)
+## 📑 Contents
 
-**الهدف:** تفهم ليه شركتين في نفس المجال واحدة بتنجح وواحدة بتقفل، وتقدر تحدد مركزك بنفسك.
-
-**اللي هتفهمه:**
-- **Strategy** (الاستراتيجية) = اختيار إيه اللي *مش* هتعمله. مش قائمة أهداف.
-- **Competitive advantage** (ميزة تنافسية): تكلفة أقل، أو تميّز، أو تركيز على شريحة.
-- **Positioning** (التموضع): إيه الجملة اللي العميل بيقولها عنك في غيابك.
-- **Market segmentation / ICP** (تقسيم السوق / العميل المثالي): متكلمش "كل الناس"، اتكلم شريحة واحدة.
-- **TAM / SAM / SOM** (حجم السوق): كله، اللي تقدر تخدمه، اللي هتجيب منه فعلاً.
-- **Porter's Five Forces** و **SWOT**: أدوات تحليل، استخدمها كقائمة أسئلة مش كشكل يتعبّى.
-
-**مصادر مجانية (English):**
-- **MIT OpenCourseWare, 15.902 Strategic Management I** — محاضرات وملاحظات MIT كاملة مجاناً. https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/
-- **OpenStax, Principles of Management** — الفصل الخاص بالاستراتيجية والتخطيط مبسّط جداً. https://openstax.org/details/books/principles-management
-- **McKinsey Explainers** — شرح مختصر لأشهر مفاهيم البزنس والاستراتيجية بلغة تنفيذية. https://www.mckinsey.com/featured-insights/mckinsey-explainers
-- **Y Combinator Startup Library** — محاضرات عن اختيار السوق والتموضع. https://www.ycombinator.com/library
-
-**اعمل إيه بعدها:** اختار 3 منافسين في مجال تصميم المواقع في مصر. اكتب لكل واحد: لمين بيبيع، إيه وعدِه، بكام، وإيه نقطة ضعفه. بعدها اكتب جملة تموضع لنفسك في سطر واحد بالشكل ده: "بساعد [مين] على [إيه] عن طريق [إيه]، مختلف عن [مين] في [إيه]".
+| # | المرحلة | بتغطي إيه |
+|---|---------|-----------|
+| 1 | [Business basics](#1-business-basics) | الشركة إيه، نماذج العمل، الأقسام، الفلوس بتيجي منين |
+| 2 | [Strategy](#2-strategy) | التموضع، المنافسين، حجم السوق |
+| 3 | [Marketing](#3-marketing) | العرض، القنوات، SEO، الإعلانات |
+| 4 | [Sales & negotiation](#4-sales--negotiation) | خط البيع، مكالمة الاستكشاف، التفاوض |
+| 5 | [Operations & delivery](#5-operations--delivery) | العمليات، إدارة المشاريع، Agile |
+| 6 | [Finance & accounting](#6-finance--accounting) | المحاسبة، القوائم، الكاش، التسعير |
+| 7 | [People & management](#7-people--management) | إدارة الناس، الفيدباك، التفويض |
+| 8 | [Product](#8-product) | المنتج، MVP، المقاييس |
+| 9 | [Your own business](#9-your-own-business) | التسعير، العروض، العقود، العملاء |
+| 10 | [Data in business](#10-data-in-business) | التحليلات، اللوحات، القرار بالأرقام |
+| 11 | [Business language](#11-business-language) | المصطلحات، إنجليزي البزنس، القراءة |
+| ➕ | [Projects](#projects-do-these) · [6-week plan](#6-week-plan) · [Vocabulary](#business-vocabulary-36-terms) · [Arabic sources](#arabic-sources) · [Notes](#notes) | |
 
 ---
 
-## 3. التسويق (Marketing)
+## 1. Business basics
+**أساسيات الشركة** · ⏱️ 4–5 ساعات
 
-**الهدف:** تفهم إزاي الشركة بتوصل للناس الغلط، وتحوّلهم لعملاء، وتقيس النتيجة.
+> تفهم الشركة كوحدة واحدة: مين بيدفع، ليه، وإيه اللي بتصرفه.
 
-**اللي هتفهمه:**
-- **Funnel** (القمع): Awareness ← Interest ← Decision ← Retention. كل مرحلة ليها شغل مختلف.
-- **Positioning message** و **Offer**: العرض = النتيجة + المدة + السعر + الضمان.
-- **Channels** (القنوات): SEO، سوشيال، إعلانات، إحالات، شراكات. كل قناة ليها تكلفة ووقت مختلفين.
-- **CAC** (تكلفة اكتساب العميل) و **conversion rate** (نسبة التحويل).
-- **Content** و **SEO** و **Brand**: الفرق بين إنك تتشاف وإنك تفتكر.
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 1.1 يعني إيه شركة | تكتب في سطر: العميل، المشكلة، القيمة |
+| 1.2 نماذج العمل والـCanvas | ترسم نموذج عمل شركة حقيقية في صفحة |
+| 1.3 أقسام الشركة | تعرف كل قسم مسؤول عن إيه ومين بيكلم مين |
+| 1.4 الفلوس بتيجي وتروح إزاي | تفرّق بين الإيراد والربح والكاش |
 
-**مصادر مجانية (English):**
-- **OpenStax, Principles of Marketing** — كتاب كامل مجاني، من أبحاث السوق للقنوات للعلامة. https://openstax.org/details/books/principles-marketing
-- **HubSpot Academy** — كورسات مجانية بشهادات مجانية (Inbound Marketing, Content Marketing, Social Media). https://academy.hubspot.com/courses
-- **Google Skillshop** — كورسات جوجل الرسمية مجاناً (إعلانات، تحليلات، تسويق رقمي). https://skillshop.exceedlms.com/student/catalog
-- **Semrush Academy** — كورسات مجانية في SEO والمحتوى والإعلانات. https://www.semrush.com/academy/
-- **Moz, Beginner's Guide to SEO** — أفضل شرح مجاني للـSEO من الصفر. https://moz.com/beginners-guide-to-seo
-- **Google Search Central documentation** — المرجع الرسمي: إزاي جوجل بيفهم موقعك. https://developers.google.com/search/docs
+### 1.1 What a business really is
+*شركة = ناس بتدفع لحاجة محتاجينها، بشكل متكرر.*
 
-**اعمل إيه بعدها:** اختار شريحة واحدة (مثال: مطاعم في الدقي). اكتب عرض في 4 سطور، واعمل صفحة هبوط واحدة ليها، وانشر 3 بوستات بتشرح مشكلة الشريحة دي. بعدها حط Google Analytics على الصفحة وقيس: كام واحد دخل، وكام واحد كلّمك.
+- 🟢 🎬 [Who Even Is An Entrepreneur? — Crash Course](https://www.youtube.com/watch?v=aozlwC3XwfY) · 11 د · أسرع مدخل: يعني إيه بزنس، بأمثلة بسيطة.
+- 🟡 📘 [Introduction to Business — OpenStax](https://openstax.org/details/books/introduction-business) · كتاب جامعي كامل مجاني · اقرا فصل 1 و2 بس.
+- 🔴 🎓 [BUS101 Introduction to Business — Saylor](https://learn.saylor.org/course/BUS101) · كورس مرتب بموديولات واختبارات.
+- 🌐 [ريادة الأعمال — إدراك](https://www.edraak.org/programs/course-v1:MITx+ENT101+2015/) · بالعربي، من الفكرة لأول عميل.
 
----
+### 1.2 Business models & the canvas
+*إزاي الشركة بتكسب: مرة واحدة، اشتراك، عمولة، إعلانات.*
 
-## 4. البيع والتفاوض (Sales & Negotiation)
+- 🟢 🎬 [Business Model Canvas — 3 Minute Overview](https://www.youtube.com/watch?v=glIA-jIGKZ0) · 3 د · الرسمة كلها في 3 دقايق.
+- 🟢 🎬 [Osterwalder Explains the Canvas in 6 Minutes](https://www.youtube.com/watch?v=RpFiL-1TVLw) · 6 د · صاحب الأداة نفسه بيشرحها.
+- 🟡 📝 [The Business Model Canvas — official template](https://www.strategyzer.com/library/the-business-model-canvas) · القالب الرسمي مجاناً، اطبعه واملا فيه.
+- 🟡 📘 [Entrepreneurship — OpenStax](https://openstax.org/details/books/entrepreneurship) · كتاب كامل، فصل نموذج العمل.
+- 🔴 🎬 [Key Activities & Resources — Crash Course #8](https://www.youtube.com/watch?v=8bu1Ltpeiu4) · 12 د · الجزء اللي بيتنسى: إيه اللي الشركة لازم تعمله فعلاً.
 
-**الهدف:** تعرف تدير محادثة بيع من غير إلحاح، وتفاوض على السعر من غير ما تخسّر العميل ولا تبيع رخيص.
+### 1.3 How a company is organised
+*كل قسم مسؤول عن حاجة واحدة، وكلهم بيتخانقوا على الوقت والفلوس.*
 
-**اللي هتفهمه:**
-- **Pipeline** (خط البيع): Prospect ← Contact ← Discovery ← Proposal ← Close.
-- **Lead / Qualified lead** و **Discovery call** (مكالمة استكشاف): أسئلة تفهم بيها المشكلة قبل ما تعرض حل.
-- **Pain, budget, decision maker, timeline**: أربع حاجات لازم تعرفهم قبل أي عرض.
-- **Objection handling** (التعامل مع الاعتراضات): "غالي"، "مش دلوقتي"، "هفكر".
-- **Negotiation**: مفاوضة على الحزمة (Scope) مش على السعر لوحده. **BATNA** = بديلك لو الصفقة فشلت.
-- **Win rate** و **Sales cycle length**: مؤشراتك الشخصية.
+- 🟢 🎬 [Business Functions — What Makes a Company Work](https://www.youtube.com/watch?v=gmpy89Nn5m4) · 8 د · جولة سريعة على الأقسام.
+- 🟡 📘 [Principles of Management — OpenStax](https://openstax.org/details/books/principles-management) · الكتاب اللي بيشرح الهيكل والوظايف.
+- 🟡 🎓 [Starting Your Small Business — Open University](https://www.open.edu/openlearn/money-management/starting-your-small-business) · 8 ساعات مجانية، عملي جداً.
+- 🌐 [منصة معارف](https://www.m3aarf.com/) · دورات إدارة عربية مجانية لو عايز تسمع بالعربي.
 
-**مصادر مجانية (English):**
-- **HubSpot Academy, Inbound Sales** — منهجية بيع كاملة بشهادة مجانية، من أول تواصل لحد الإغلاق. https://academy.hubspot.com/courses/inbound-sales
-- **MIT OpenCourseWare, 15.667 Negotiation and Conflict Management** — التفاوض بشكل أكاديمي وعملي، ملاحظات محاضرات كاملة. https://ocw.mit.edu/courses/15-667-negotiation-and-conflict-management-spring-2001/
-- **Y Combinator, How to Get Your First Customers** — أول 10 عملاء: من فين وإزاي. https://www.youtube.com/watch?v=hyYCn_kAngI
-- **Y Combinator, Sales and Marketing (Startup Library)** — محاضرة كاملة عن البيع في الشركات الصغيرة. https://www.ycombinator.com/library/dc-how-to-start-a-startup-sales-and-marketing-how-to-talk-to-investors
-- **The Futur, How To Attract New Customers** — بيع الخدمات الإبداعية والتصميم تحديداً. https://thefutur.com/watch/attract-new-customers-freelance-business
+### 1.4 Where the money comes from and goes
+*الإيراد ≠ الربح ≠ الكاش. التلاتة مختلفين.*
 
-**اعمل إيه بعدها:** اكتب سيكوينس 5 رسائل تواصل (رسالة أولى + 3 متابعات + رسالة إغلاق) لشريحة واحدة، واكتب 10 أسئلة لمكالمة استكشاف. بعدها جرّبهم في 3 محادثات حقيقية وسجّل: إيه اللي اتقال، وإيه الاعتراض اللي سمعته أكتر.
-
----
-
-## 5. العمليات والتسليم (Operations & Delivery)
-
-**الهدف:** تحوّل شغلك من "كل مشروع مفاجأة" لعملية ثابتة بتسلّم في الوقت.
-
-**اللي هتفهمه:**
-- **Process** (العملية) و **SOP**: خطوات مكتوبة تمنع النسيان.
-- **Project management**: Scope, Milestones, Dependencies, Risks.
-- **Agile / Scrum**: Sprint، Backlog، Review. مناسب للمشاريع اللي بتتغير، مش لكل حاجة.
-- **Scope creep** (اتساع النطاق): أخطر كلمة في الشغل الحر، وحلها في العقد مش في الكلام.
-- **Capacity** (الطاقة): كام مشروع تقدر تخلصه في نفس الوقت من غير ما الجودة تقع.
-- **Quality** و **handover**: التسليم مش ملف، التسليم إن العميل يعرف يستخدمه.
-
-**مصادر مجانية (English):**
-- **Saylor Academy, BUS402 Project Management** — كورس إدارة مشاريع كامل مجاناً. https://learn.saylor.org/course/BUS402
-- **MIT OpenCourseWare, 15.761 Introduction to Operations Management** — العمليات: الطاقة، الطابور، الجودة. https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/
-- **Atlassian Agile Guide** — أفضل شرح مجاني وعملي لـAgile وScrum. https://www.atlassian.com/agile
-- **Scrum Guides** — الدليل الرسمي لـScrum مجاناً. https://scrumguides.org/
-- **Lean Enterprise Institute** — أساسيات Lean وإزاي تشيل الهدر من أي عملية. https://www.lean.org/
-- **Saylor Academy, BUS300 Operations Management** — لو عايز النسخة الأكاديمية بالاختبارات. https://learn.saylor.org/course/view.php?id=1251
-
-**اعمل إيه بعدها:** اكتب عملية تسليم موقع في 6 خطوات من أول "اتفقنا" لحد "اتسلّم"، وحدد لكل خطوة: مين بيعملها، بتاخد كام يوم، وإيه اللي العميل لازم يوافق عليه. استخدمها في المشروع الجاي حرفياً.
+- 🟢 🎬 [Fundamentals of Finance & Economics for Businesses — freeCodeCamp](https://www.freecodecamp.org/news/fundamentals-of-finance-economics-for-businesses/) · كورس فيديو، أساسيات الفلوس في الشركة.
+- 🟡 🎬 [Understanding Financial Statements — Crash Course #15](https://www.youtube.com/watch?v=_HK5gpg39pY) · 12 د · من الإيراد للربح للكاش.
+- 🟡 📘 [Introduction to Business — OpenStax](https://openstax.org/details/books/introduction-business) · الفصول الخاصة بالتمويل.
+- 🔴 📘 [Principles of Finance — OpenStax](https://openstax.org/details/books/principles-finance) · أعمق، لو حبيت تفهم قرارات الاستثمار.
 
 ---
 
-## 6. المحاسبة والتمويل لغير المتخصصين (Finance & Accounting)
+## 2. Strategy
+**الاستراتيجية** · ⏱️ 3–4 ساعات
 
-**الهدف:** تفهم فلوس الشركة من غير ما تبقى محاسب: تقرا قائمة، تحسب تكلفتك، وتحدد سعرك صح.
+> الاستراتيجية = اختيار إيه اللي مش هتعمله، مش قائمة أهداف.
 
-**اللي هتفهمه:**
-- **Revenue / COGS / Gross margin** (الإيراد / تكلفة الخدمة / هامش الربح الإجمالي).
-- **P&L** (قائمة الأرباح والخسائر) و **Balance sheet** (الميزانية) و **Cash flow** (التدفق النقدي). الفرق بينهم أهم من الأرقام نفسها.
-- **Profit ≠ Cash**: شركة رابحة ممكن تقفل لأن الكاش خلص.
-- **Fixed vs variable costs**, **break-even** (نقطة التعادل), **runway** (قد إيه تقدر تكمل).
-- **Unit economics**: ربح الوحدة الواحدة (مشروع واحد، عميل واحد) قبل أي حساب كبير.
-- **Invoice / retainer / deposit**: الفرق بين دفعة مقدمة، ودفعة شهرية، وفاتورة.
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 2.1 الاستراتيجية إيه | تفرّق بين خطة واستراتيجية |
+| 2.2 تحليل المنافسين | تحلل سوق بـ5 قوى |
+| 2.3 التموضع وحجم السوق | تكتب جملة تموضع لنفسك |
 
-**مصادر مجانية (English):**
-- **OpenStax, Principles of Financial Accounting** — كتاب محاسبة كامل مجاني، بلغة واضحة. https://openstax.org/details/books/principles-financial-accounting
-- **OpenStax, Principles of Finance** — تمويل الشركات والاستثمار. https://openstax.org/details/books/principles-finance
-- **AccountingCoach** — شرح مجاني ممتاز لأي مصطلح محاسبي مع أمثلة. https://www.accountingcoach.com/
-- **Khan Academy, Finance and capital markets** — فيديوهات قصيرة للفهم السريع. https://www.khanacademy.org/economics-finance-domain/core-finance
-- **MIT OpenCourseWare, 15.401 Finance Theory I** — لو عايز العمق الأكاديمي. https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/
-- **Saylor Academy, BUS202 Principles of Finance** — كورس مرتب باختبارات. https://learn.saylor.org/course/bus202
-- **Corporate Finance Institute, Free Resources** — قوالب وشرحات مجانية (P&L، تسعير، تحليل). https://corporatefinanceinstitute.com/resources/
+### 2.1 What strategy actually is
+*قرارات صعبة على حساب إيه، مش طموحات.*
 
-**اعمل إيه بعدها:** اعمل P&L بسيط لشهر واحد من شغلك: الإيراد، التكلفة المباشرة، المصاريف الثابتة، الربح. بعدها احسب: لو الموقع بـ6000 جنيه وبياخد منك 30 ساعة، إيه أجرك الحقيقي في الساعة بعد المصاريف؟ ولو مصاريفك الشهرية 4000 جنيه، محتاج كام مشروع في الشهر عشان تغطيها؟
+- 🟢 📝 [McKinsey Explainers](https://www.mckinsey.com/featured-insights/mckinsey-explainers) · شرح مختصر لأشهر مفاهيم البزنس بلغة تنفيذية.
+- 🟡 📘 [Principles of Management — OpenStax](https://openstax.org/details/books/principles-management) · فصول التخطيط والاستراتيجية.
+- 🔴 📘 [15.902 Strategic Management I — MIT OCW](https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/) · محاضرات وملاحظات MIT كاملة مجاناً.
 
----
+### 2.2 Competitive analysis
+*مين بينافسك، وإيه اللي بيمنع حد جديد يدخل.*
 
-## 7. الناس والإدارة (People & Management)
+- 🟢 🎬 [Porter's 5 Forces Explained — B2U](https://www.youtube.com/watch?v=Dfp23xSqpdk) · 9 د · أوضح شرح للخمس قوى.
+- 🟡 🎬 [The 5 Forces That Make Companies Successful — HBR](https://www.youtube.com/watch?v=XCWHSeDU-zk) · 4 د · نفس الفكرة من هارفارد بزنس ريفيو.
+- 🔴 🎬 [Michael Porter on Competitive Strategy (Part 1)](https://www.youtube.com/watch?v=-O2pWygdVHM) · محاضرة كاملة من صاحب النظرية.
 
-**الهدف:** تفهم إزاي الفرق بتدار، وتقدر تشتغل مع حد تاني (فريلانسر، مصمم، مطور) من غير ما الشغل يقع.
+### 2.3 Positioning & market size
+*العميل بيقول عنك إيه في غيابك، والسوق قد إيه.*
 
-**اللي هتفهمه:**
-- **Hiring vs outsourcing**: إمتى توظّف وإمتى تدفع لمشروع.
-- **Delegation** (التفويض): تسليم المهمة بنتيجة واضحة، مش بخطوات.
-- **Feedback**: محادثة قصيرة، محددة، في وقتها. المدح العام والفيدباك خاص.
-- **Performance** و **KPIs**: تقيس النتيجة مش الحضور.
-- **Motivation** و **burnout**: الناس بتسيب المدير مش الشركة.
-
-**مصادر مجانية (English):**
-- **OpenStax, Principles of Management** — إدارة، تحفيز، فرق، قيادة. https://openstax.org/details/books/principles-management
-- **Saylor Academy, BUS208 Principles of Management** — نسخة الكورس المرتبة. https://learn.saylor.org/course/bus208
-- **Manager Tools** — بودكاست إداري مجاني، حلقات قصيرة وعملية. https://www.manager-tools.com/
-- **Radical Candor** — إطار الفيدباك الصريح والمهتم، موارد مجانية. https://www.radicalcandor.com/
-- **Y Combinator Startup Library** — محاضرات عن بناء الفريق وإدارته. https://www.ycombinator.com/library
-
-**اعمل إيه بعدها:** اكتب "بريف تفويض" لصفحة واحدة: النتيجة المطلوبة، الموعد، معايير القبول، والحدود. استخدمه مع أول حد تشتغل معاه. واكتب سكريبت فيدباك من 4 سطور تجربه في أقرب موقف.
+- 🟢 🎬 [Understanding Market Positioning](https://www.youtube.com/watch?v=l_AOrQOPYiI) · 6 د · التموضع بأمثلة.
+- 🟢 🎬 [TAM SAM SOM in Under 60 Seconds](https://www.youtube.com/watch?v=as4YPuFv79A) · دقيقة · حجم السوق بسرعة.
+- 🟡 🎓 [Startup School — Y Combinator](https://www.startupschool.org/) · كورس مجاني كامل، فيه دروس عن اختيار السوق.
+- 🌐 [أساسيات إدارة الأعمال — رواق](https://www.rwaq.org/courses/business-management01) · بالعربي، مدخل منظم.
 
 ---
 
-## 8. المنتج (Product)
+## 3. Marketing
+**التسويق** · ⏱️ 5–6 ساعات
 
-**الهدف:** تفهم إزاي قرار "نعمل إيه بعد كده" بيتاخد، وإن الشغل مش قائمة ميزات.
+> توصّل للناس الصح، وتحوّلهم لعملاء، وتقيس النتيجة.
 
-**اللي هتفهمه:**
-- **Discovery** (الاستكشاف): تتكلم مع مستخدمين قبل ما تبني.
-- **MVP** (أصغر نسخة تنفع): أقل حاجة تثبت إن الفكرة بتشتغل.
-- **Product-market fit**: الناس بتستخدم وبتدفع وبتفضل، مش بتجرب وتمشي.
-- **Metrics**: **North star metric**، **activation**، **retention**، **churn**.
-- **Prioritisation**: Impact/Effort، أو RICE.
-- **Roadmap**: وعد بالاتجاه، مش وعد بالتواريخ.
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 3.1 أساسيات التسويق | تكتب عرض في 4 سطور |
+| 3.2 SEO والظهور في جوجل | تظبط صفحة تتشاف |
+| 3.3 الإعلانات والمحتوى والقياس | تعرف أي قناة بتجيب عميل |
 
-**مصادر مجانية (English):**
-- **Silicon Valley Product Group (SVPG)** — مقالات Marty Cagan عن إدارة المنتج. https://www.svpg.com/articles/
-- **Product Talk** — منهجية Discovery بتاعت Teresa Torres مجاناً. https://www.producttalk.org/
-- **Mind the Product** — مجتمع ومقالات ومحاضرات مجانية. https://www.mindtheproduct.com/
-- **Y Combinator Startup Library** — محاضرات عن بناء المنتج وأول نسخة. https://www.ycombinator.com/library
+### 3.1 Marketing fundamentals
+*الفكرة: رسالة واضحة لشريحة واحدة، مش إعلان لكل الناس.*
 
-**اعمل إيه بعدها:** اختار صفحة واحدة من موقع عميل (مثلاً صفحة الحجز). اكتب: المشكلة، 3 حلول محتملة، الحل الأصغر اللي يستحق التجربة، ومقياس واحد يقولك نجح ولا لأ.
+- 🟢 🎬 [Digital Marketing Full Course — Simplilearn](https://www.youtube.com/watch?v=5altc8xTzBg) · كورس كامل، خد أول ساعتين بس.
+- 🟡 📘 [Principles of Marketing — OpenStax](https://openstax.org/details/books/principles-marketing) · كتاب كامل مجاني.
+- 🟡 🎓 [HubSpot Academy — free courses](https://academy.hubspot.com/courses) · كورسات مجانية بشهادات مجانية.
+- 🔴 🎓 [Google Skillshop](https://skillshop.exceedlms.com/student/catalog) · كورسات جوجل الرسمية مجاناً.
 
----
+### 3.2 SEO & getting found
+*إن جوجل يفهم موقعك، وإن الناس تلاقيه.*
 
-## 9. شغلك الخاص: بيع خدمات الويب (Running Your Own Small Business)
+- 🟢 📝 [Beginner's Guide to SEO — Moz](https://moz.com/beginners-guide-to-seo) · أفضل شرح مجاني للـSEO من الصفر.
+- 🟡 🎬 [Complete SEO Course for Beginners](https://www.youtube.com/watch?v=xsVTqzratPs) · 2 ساعة · كورس كامل مرتب.
+- 🟡 🎓 [SEO Course for Beginners — Ahrefs](https://ahrefs.com/academy/seo-training-course) · كورس مجاني من شركة أدوات SEO كبيرة.
+- 🔴 📝 [Google Search Central docs](https://developers.google.com/search/docs) · المرجع الرسمي، ارجع له وقت الشغل.
+- 🌐 [التسويق الرقمي و SEO — إدراك](https://courses.edraak.org/courses/course-v1:Google+SEO+2019SP/course/) · بالعربي وبالتعاون مع جوجل.
 
-**الهدف:** تحوّل مهارتك التقنية لدخل ثابت: عميل محدد، عرض واضح، سعر مدروس، عرض بيع، عقد، وتسليم.
+### 3.3 Ads, content & measurement
+*كل قناة ليها تكلفة ووقت مختلفين.*
 
-**اللي هتفهمه:**
-- **Niche** (التخصص): "مواقع لمطاعم في الدقي" بتجيب شغل أكتر من "أعمل أي موقع".
-- **Productised service**: باكدجات ثابتة بأسعار ثابتة بدل تسعير كل مشروع من الصفر.
-- **Pricing**: تسعير بالقيمة (Value) مش بالساعة، وليه السعر المنخفض بيجيب عميل أصعب.
-- **Proposal** (عرض البيع): مشكلة العميل، الحل، المدة، السعر، وما هو مش داخل.
-- **Contract / SOW / NDA**: اللي بيحميك من Scope creep.
-- **Retainer** (اشتراك شهري): صيانة، تحديثات، تقارير. ده اللي بيخلي الدخل ثابت.
-- **Retention** (الاحتفاظ): عميل قديم بيرجع أرخص من عميل جديد بـ5 مرات.
-- **Case study**: مشروع + مشكلة + نتيجة. ده أقوى أداة بيع.
-
-**مصادر مجانية (English):**
-- **The Futur, How To Charge For Creative Work** — تسعير الشغل الإبداعي من أشهر مدرّس في المجال. https://thefutur.com/watch/how-to-charge-for-creative-work-sales-masterclass
-- **The Futur, Pricing Design Work** — فيديو كامل عن التسعير النفسي والعملي. https://www.youtube.com/watch?v=RKXZ7t_RiOE
-- **The Futur, 3 Steps To Get New Customers** — جلب العملاء للخدمات الإبداعية. https://thefutur.com/watch/3-steps-to-get-new-customers-masterclass
-- **The Futur (YouTube channel)** — مكتبة كبيرة مجانية عن البزنس والتصميم. https://www.youtube.com/@thefutur
-- **Open University, Starting your small business** — من الفكرة للتسجيل والمصاريف. https://www.open.edu/openlearn/money-management/starting-your-small-business
-- **Open University, Entrepreneurship: from ideas to reality** — من الفكرة لأول عميل. https://www.open.edu/openlearn/money-business/entrepreneurship-ideas-reality/
-- **SCORE** — إرشاد وورش مجانية لأصحاب المشاريع الصغيرة (منظمة أمريكية، لكن المادة والأدوات مفيدة عالمياً). https://www.score.org/
-- **SBA Business Guide** — دليل حكومي مجاني لخطوات تأسيس وإدارة مشروع. https://www.sba.gov/business-guide
-- **Freelancers Union** — موارد مجانية للعمل الحر: عقود، تسعير، تأمين، فوترة. https://www.freelancersunion.org/
-- **freeCodeCamp, Ultimate Freelancing Guide for Web Developers** — فيديو كامل عن الفريلانس للمطورين. https://www.youtube.com/watch?v=4TIvB8zDFio
-
-**اعمل إيه بعدها:** جهّز 5 حاجات قبل أول رسالة بيع:
-1. شريحة واحدة محددة.
-2. 3 باكدجات بأسعار (مثلاً أساسي / كامل / متكامل) مع تحديد اللي مش داخل.
-3. قالب عرض بيع في صفحتين.
-4. عقد أو SOW من صفحة (النطاق، الدفعات، عدد التعديلات، ملكية الشغل).
-5. فاتورة + طريقة تحصيل.
-بعدها ابعت 10 رسائل مخصصة لشريحة واحدة، كل واحدة بلينك ديمو شبه شغلهم.
+- 🟡 🎓 [Semrush Academy](https://www.semrush.com/academy/) · كورسات مجانية في SEO والمحتوى والإعلانات.
+- 🟡 🎓 [Google Skillshop](https://skillshop.exceedlms.com/student/catalog) · مسارات جوجل إعلانات وتحليلات.
+- 🌐 [التسويق الإلكتروني وإدارة الحملات — رواق](https://rwaq.org/course/course-v1-edrakk-e101-2026/) · بالعربي، عملي.
+- 🌐 [كورس ديجيتال ماركتنج بالعربي — عماد محمد](https://emadmohamed.com/%d9%83%d9%88%d8%b1%d8%b3-%d8%af%d9%8a%d8%ac%d9%8a%d8%aa%d8%a7%d9%84-%d9%85%d8%a7%d8%b1%d9%83%d8%aa%d9%8a%d9%86%d8%ac-%d8%a8%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/) · كورس عربي كامل مجاني.
 
 ---
 
-## 10. الداتا في البزنس: مكانك كشخص تقني (Business Analytics)
+## 4. Sales & negotiation
+**البيع والتفاوض** · ⏱️ 4–5 ساعات
 
-**الهدف:** تستخدم مهارتك التقنية في حاجة الشركات بتدفع فيها فعلاً: تقيس وتفسّر وتقرر.
+> تبيع من غير إلحاح، وتتفاوض من غير ما تبيع رخيص.
 
-**اللي هتفهمه:**
-- **KPI vs vanity metric**: الرقم اللي بيطمنك مش الرقم اللي بيفيدك.
-- **Funnel analysis** و **cohort**: من فين بيقع الناس.
-- **Attribution**: مين جاب العميل فعلاً.
-- **Dashboard** و **reporting**: صفحة واحدة بتتقرا في دقيقة.
-- **Experiment (A/B)**: تغيير واحد، مقياس واحد، مدة محددة.
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 4.1 البيع بيشتغل إزاي | ترسم خط بيع من 5 خطوات |
+| 4.2 مكالمة الاستكشاف والاعتراضات | تكتب 10 أسئلة وتسألها فعلاً |
+| 4.3 التفاوض | تتفاوض على الحزمة مش على السعر |
 
-**مصادر مجانية (English):**
-- **Google Analytics Academy (GA4)** — كورسات جوجل الرسمية للتحليلات مجاناً. https://analytics.google.com/analytics/academy/
-- **Google Analytics 4 video series** — سلسلة فيديوهات رسمية قصيرة. https://support.google.com/analytics/answer/13284728?hl=en
-- **Microsoft Learn, Power BI training** — مسارات تعلم مجانية لـPower BI. https://learn.microsoft.com/en-us/training/browse/?products=power-bi
-- **MIT OpenCourseWare, 15.071 The Analytics Edge** — تحليل بيانات لقرارات بزنس حقيقية. https://ocw.mit.edu/courses/15-071-the-analytics-edge-spring-2017/
-- **Looker Studio** — أداة مجانية تماماً لبناء اللوحات (مش كورس، بس ده اللي هتشتغل بيه). https://lookerstudio.google.com/
+### 4.1 How selling works
+*البيع = فهم مشكلة، مش عرض إمكانياتك.*
 
-**اعمل إيه بعدها:** حط GA4 على واحد من مواقعك، وابنِ لوحة في Looker Studio فيها: زوار، مصادر الزيارات، الصفحات الأكثر، ونسبة اللي بيكلّموك. بعدها اكتب قالب تقرير شهري في صفحة واحدة، وده بقى خدمة retainer تبيعها بـ500–1500 جنيه شهرياً لكل عميل.
+- 🟡 🎓 [Inbound Sales Certification — HubSpot](https://academy.hubspot.com/courses/inbound-sales) · منهجية بيع كاملة، شهادة مجانية.
+- 🟡 🎬 [How to Get Your First Customers — YC](https://www.youtube.com/watch?v=hyYCn_kAngI) · أول 10 عملاء، من فين.
+- 🔴 🎬 [Sales & Marketing — How to Start a Startup (YC)](https://www.ycombinator.com/library/dc-how-to-start-a-startup-sales-and-marketing-how-to-talk-to-investors) · محاضرة كاملة.
 
----
+### 4.2 Discovery calls & objections
+*اسأل قبل ما تعرض. الاعتراض غالباً سؤال.*
 
-## 11. لغة البزنس والمصطلحات (Vocabulary & Conversation)
+- 🟢 🎬 [How to Run a Sales Discovery Call (mock call)](https://www.youtube.com/watch?v=4tzjLND4IxY) · 15 د · مكالمة حقيقية + تحليل.
+- 🟡 🎬 [How To Attract New Customers — The Futur](https://thefutur.com/watch/attract-new-customers-freelance-business) · بيع الخدمات الإبداعية تحديداً.
+- 🟡 🎬 [3 Steps To Get New Customers — The Futur](https://thefutur.com/watch/3-steps-to-get-new-customers-masterclass) · نفس الموضوع بزاوية تنفيذية.
 
-**الهدف:** تدخل أي اجتماع بزنس وتفهم، وتسأل سؤال صح، وتتكلم من غير ما تحس إنك غريب.
+### 4.3 Negotiation
+*تفاوض على النطاق والدفعات، مش على السعر لوحده.*
 
-**اللي هتفهمه:** المصطلحات نفسها مش صعبة، المشكلة إنها بتتقال بسرعة وبافتراض إنك عارفها. الحل: قاموس صغير + تدريب على الشرح بصوت عالي.
-
-**مصادر مجانية (English):**
-- **Investopedia, Financial Terms Dictionary** — أشهر قاموس مالي/بزنس مجاني. https://www.investopedia.com/financial-term-dictionary-4769738
-- **Corporate Finance Institute, Resources** — شرح مصطلحات وقوالب بجمل قصيرة. https://corporatefinanceinstitute.com/resources/
-- **McKinsey Explainers** — تعريف المفاهيم بلغة تنفيذية، ممتاز للاجتماعات. https://www.mckinsey.com/featured-insights/mckinsey-explainers
-- **British Council, Business English** — دروس إنجليزي بزنس مجانية بمستويات. https://learnenglish.britishcouncil.org/business-english
-- **Business English Pod** — دروس صوتية مجانية للمحادثات والاجتماعات والمكالمات. https://www.businessenglishpod.com/
-- **Paul Graham, Essays** — مقالات مجانية عن الشركات والتفكير، أفضل تدريب على قراءة البزنس بالإنجليزي. https://paulgraham.com/articles.html
-- **Stanford eCorner** — محاضرات رواد أعمال حقيقية، مجاناً. https://ecorner.stanford.edu/
-
-**اعمل إيه بعدها:** خد 5 مصطلحات من الجدول اللي تحت كل أسبوع، واشرح كل واحد بصوت عالي في دقيقة، بمثال من شغلك. بعدها اقرا مقال واحد لـPaul Graham في الأسبوع واكتب 3 سطور: الفكرة، وإيه اللي يطبق على شغلك.
+- 🟢 🎬 [How to Become a Better Negotiator — Crash Course](https://www.youtube.com/watch?v=FTrxX0b4I4o) · 11 د · أساسيات التفاوض.
+- 🟡 🎬 [Every Harvard Negotiation Tactic in 15 Minutes](https://www.youtube.com/watch?v=uwwezLD4MgY) · 15 د · تكتيكات جاهزة للتجربة.
+- 🔴 📘 [15.667 Negotiation and Conflict Management — MIT OCW](https://ocw.mit.edu/courses/15-667-negotiation-and-conflict-management-spring-2001/) · ملاحظات محاضرات كاملة.
 
 ---
 
-# المصطلحات اللي هتسمعها في أي اجتماع
+## 5. Operations & delivery
+**العمليات والتسليم** · ⏱️ 3–4 ساعات
 
-| المصطلح | معناه بالعربي | بيتقال فين |
-|---------|---------------|------------|
+> الشغل يخرج في الوقت، بنفس الجودة، من غير مفاجآت.
+
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 5.1 العملية والجودة | تكتب عملية تسليم في 6 خطوات |
+| 5.2 إدارة المشاريع | تعمل خطة بميلستونات |
+| 5.3 Agile وScrum | تعرف إمتى تستخدمهم وإمتى لأ |
+
+### 5.1 Process & quality
+*الهدر بيتشال بالملاحظة والقياس، مش بشغل أكتر.*
+
+- 🟡 📘 [Lean Enterprise Institute](https://www.lean.org/) · أساسيات Lean وإزاي تشيل الهدر.
+- 🟡 📘 [15.761 Introduction to Operations Management — MIT OCW](https://ocw.mit.edu/courses/15-761-introduction-to-operations-management-spring-2013/) · الطاقة والطابور والجودة.
+- 🔴 🎓 [BUS300 Operations Management — Saylor](https://learn.saylor.org/course/view.php?id=1251) · نسخة أكاديمية باختبارات.
+
+### 5.2 Project management
+*النطاق والموعد والتكلفة: تختار اتنين.*
+
+- 🟢 🎬 [Full Project Management Course in 60 Minutes](https://www.youtube.com/watch?v=yKf3-gL5dFk) · ساعة واحدة · من الصفر.
+- 🟡 🎬 [Project Planning & Management — Full Course](https://www.youtube.com/watch?v=Rm8QkxQUib8) · كورس كامل مجاني.
+- 🟡 🎓 [BUS402 Project Management — Saylor](https://learn.saylor.org/course/BUS402) · كورس مرتب بموديولات.
+- 🌐 [إدارة المشاريع الاحترافية (PMP) — رواق](https://www.rwaq.org/courses/pmp3) · بالعربي.
+
+### 5.3 Agile & Scrum
+*للمشاريع اللي بتتغير، مش لكل حاجة.*
+
+- 🟢 🎬 [Intro to Scrum in Under 10 Minutes](https://www.youtube.com/watch?v=XU0llRltyFM) · 10 د · أسرع شرح.
+- 🟡 📘 [Scrum Guides](https://scrumguides.org/) · الدليل الرسمي مجاناً.
+- 🟡 📝 [Atlassian Agile Guide](https://www.atlassian.com/agile) · شرح عملي بأمثلة شغل حقيقي.
+
+---
+
+## 6. Finance & accounting
+**المحاسبة والتمويل** · ⏱️ 6–8 ساعات
+
+> تقرا قائمة، تحسب تكلفتك، وتحدد سعرك من غير تخمين.
+
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 6.1 أساسيات المحاسبة | تفهم القيد والحساب |
+| 6.2 القوائم الثلاثة | تقرا P&L وميزانية وكاش |
+| 6.3 الكاش مقابل الربح | تفسّر ليه شركة رابحة تقفل |
+| 6.4 التسعير ونقطة التعادل | تحسب سعرك الحقيقي |
+
+### 6.1 Accounting basics
+*المحاسبة لغة، ومفرداتها قليلة.*
+
+- 🟢 🎬 [Financial Statements: All the Basics in 8 Minutes](https://www.youtube.com/watch?v=Fi1wkUczuyk) · 8 د · أسرع مدخل.
+- 🟡 🎬 [Complete Financial Accounting Course (11 hours)](https://www.youtube.com/watch?v=eyXKvOrDoqw) · كورس كامل لو حبيت تعمّق.
+- 🟡 📘 [Principles of Financial Accounting — OpenStax](https://openstax.org/details/books/principles-financial-accounting) · كتاب كامل مجاني.
+- 🟡 📝 [AccountingCoach](https://www.accountingcoach.com/) · شرح مجاني لأي مصطلح محاسبي.
+- 🌐 [المحاسبة المالية (AFM101) — إدراك](https://courses.edraak.org/courses/course-v1:edraak+AFM101+T4_2019/course/) · بالعربي.
+
+### 6.2 The three statements
+*P&L، الميزانية، الكاش: تلاتة بيحكوا قصة واحدة.*
+
+- 🟢 🎬 [Understanding Financial Statements — Crash Course #15](https://www.youtube.com/watch?v=_HK5gpg39pY) · 12 د.
+- 🟡 📘 [Principles of Financial Accounting — OpenStax](https://openstax.org/details/books/principles-financial-accounting) · فصل القوائم.
+- 🟡 🎓 [Finance and Capital Markets — Khan Academy](https://www.khanacademy.org/economics-finance-domain/core-finance) · فيديوهات قصيرة للفهم السريع.
+- 🌐 [أساسيات المحاسبة لغير المحاسبين](https://mohasabe.com/courses/%d8%af%d9%88%d8%b1%d8%a9-%d9%85%d8%ad%d8%a7%d8%b3%d8%a8%d8%a9-%d9%84%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%b3%d8%a8%d9%8a%d9%86/) · دورة عربية مجانية.
+
+### 6.3 Cash vs profit
+*شركة رابحة بتقفل لما الكاش يخلص.*
+
+- 🟢 🎬 [Cash Flow vs Profit — What's the Difference?](https://www.youtube.com/watch?v=8RxYSUEnVXQ) · 8 د · الفرق في 8 دقايق.
+- 🟡 📝 [Corporate Finance Institute — free resources](https://corporatefinanceinstitute.com/resources/) · شرحات وقوالب مجانية.
+- 🔴 📘 [15.401 Finance Theory I — MIT OCW](https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/) · العمق الأكاديمي.
+
+### 6.4 Pricing, break-even & unit economics
+*سعرك لازم يغطي تكلفتك ويطلع ربح، وإلا بتشتغل ببلاش.*
+
+- 🟢 🎬 [How Break Even Point Works in 5 Minutes](https://www.youtube.com/watch?v=hrqIJoBf90A) · 5 د.
+- 🟢 🎬 [7 Pricing Strategies — How To Price A Product](https://www.youtube.com/watch?v=qutavZTkFeY) · 12 د · استراتيجيات تسعير.
+- 🟡 🎓 [BUS202 Principles of Finance — Saylor](https://learn.saylor.org/course/bus202) · كورس مرتب.
+- 🌐 [التسعير بالساعة أم لكل مشروع؟ — أكاديمية حسوب](https://academy.hsoub.com/freelance/finance/%D8%A3%D9%8A%D9%87%D9%85%D8%A7-%D8%A3%D9%81%D8%B6%D9%84%D8%9F-%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1-%D8%A8%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A3%D9%85-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%B3%D8%B9%D8%B1-%D9%84%D9%83%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%9F-r159/) · مقال عربي عملي.
+
+---
+
+## 7. People & management
+**الناس والإدارة** · ⏱️ 2–3 ساعات
+
+> الناس بتسيب المدير مش الشركة.
+
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 7.1 إدارة الناس | تكتب بريف تفويض لصفحة |
+| 7.2 الفيدباك | تجري محادثة فيدباك في 4 سطور |
+
+### 7.1 Managing people
+*وضوح التوقعات أهم من الحماس.*
+
+- 🟡 📘 [Principles of Management — OpenStax](https://openstax.org/details/books/principles-management) · إدارة وتحفيز وفرق وقيادة.
+- 🟡 🎓 [BUS208 Principles of Management — Saylor](https://learn.saylor.org/course/bus208) · نسخة الكورس المرتبة.
+- 🎧 [Manager Tools](https://www.manager-tools.com/) · بودكاست إداري مجاني، حلقات قصيرة عملية.
+
+### 7.2 Feedback & delegation
+*فيدباك محدد في وقته، وتسليم بنتيجة مش بخطوات.*
+
+- 🟢 🎬 [The SBI Feedback Model — Google](https://www.youtube.com/watch?v=63jtV5nmrW8) · 4 د · إطار جاهز للتجربة.
+- 🟢 🎬 [The Secret to Giving Great Feedback — TED](https://www.youtube.com/watch?v=wtl5UrrgU8c) · 6 د.
+- 🟡 📝 [Radical Candor](https://www.radicalcandor.com/) · إطار الفيدباك الصريح والمهتم.
+- 🎓 [Crash Course Business: Soft Skills](https://thecrashcourse.com/topic/businesssoftskills/) · سلسلة قصيرة عن التواصل والتفاوض والقيادة.
+
+---
+
+## 8. Product
+**المنتج** · ⏱️ 3–4 ساعات
+
+> الشغل مش قائمة ميزات، ده قرارات على مين نخدم وإيه نبني.
+
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 8.1 إدارة المنتج إيه | تعرف مين بيملك القرار |
+| 8.2 الاستكشاف وMVP | تحدد أصغر نسخة تستحق التجربة |
+| 8.3 المقاييس | تختار مقياس واحد للنجاح |
+
+### 8.1 What product management is
+*قرارات، مش شاشات.*
+
+- 🟢 🎬 [What is Product Management?](https://www.youtube.com/watch?v=nywjchZmmKg) · 5 د · تعريف سريع.
+- 🟡 📝 [SVPG — Articles](https://www.svpg.com/articles/) · مقالات Marty Cagan، أفضل مرجع مجاني.
+- 🟡 📝 [Mind the Product](https://www.mindtheproduct.com/) · مجتمع ومقالات ومحاضرات مجانية.
+
+### 8.2 Discovery & MVP
+*اتكلم مع مستخدمين قبل ما تبني، وابني أقل حاجة تثبت الفكرة.*
+
+- 🟢 🎬 [How to Build an MVP — YC Startup School](https://www.youtube.com/watch?v=QRZ_l7cVzzU) · 20 د · من YC مباشرة.
+- 🟡 🎬 [MVP and Pivoting — Crash Course #6](https://www.youtube.com/watch?v=kmfC-i9WgH0) · 12 د · بأمثلة.
+- 🟡 📝 [Product Talk](https://www.producttalk.org/) · منهجية Discovery خطوة بخطوة.
+
+### 8.3 Metrics
+*مقياس واحد بيلخص القيمة، والباقي تفاصيل.*
+
+- 🟢 🎬 [North Star Metric Explained](https://www.youtube.com/watch?v=g0n1HiOxhfs) · 6 د.
+- 🟡 📘 [15.071 The Analytics Edge — MIT OCW](https://ocw.mit.edu/courses/15-071-the-analytics-edge-spring-2017/) · تحليل بيانات لقرارات بزنس حقيقية.
+- 🎬 [Crash Course Business: Entrepreneurship (playlist)](https://www.youtube.com/playlist?list=PL8dPuuaLjXtNamNKW5qlS-nKgA0on7Qze) · سلسلة قصيرة تغطي المنتج والفلوس والعملاء.
+
+---
+
+## 9. Your own business
+**شغلك الخاص: بيع خدمات الويب** · ⏱️ 5–6 ساعات
+
+> أسرع جزء بيرجّع فلوس: عميل محدد، عرض واضح، سعر مدروس، عقد، تسليم.
+
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 9.1 التخصص والباكدجات | 3 باكدجات بأسعار ونطاق |
+| 9.2 التسعير | سعر مبني على قيمة مش على ساعات |
+| 9.3 العرض والعقد | عرض صفحتين وعقد صفحة |
+| 9.4 جلب العملاء | 10 رسائل مخصصة لشريحة واحدة |
+| 9.5 الاحتفاظ بالعميل | خدمة شهرية (retainer) |
+
+### 9.1 Niche & productised service
+*«مواقع لمطاعم في الدقي» بتجيب شغل أكتر من «أعمل أي موقع».*
+
+- 🟢 🎬 [How to Price & Scope Websites Like a Pro](https://www.youtube.com/watch?v=ViTBb5RilBo) · 20 د · النطاق والسعر مع بعض.
+- 🟡 🎬 [Entrepreneurship: From Ideas to Reality — Open University](https://www.open.edu/openlearn/money-business/entrepreneurship-ideas-reality/) · من الفكرة لأول عميل.
+- 🟡 📝 [SCORE — free mentoring & resources](https://www.score.org/) · أدوات وقوالب مشاريع صغيرة (منظمة أمريكية، المادة مفيدة عالمياً).
+
+### 9.2 Pricing your work
+*السعر المنخفض بيجيب أصعب عميل.*
+
+- 🟢 🎬 [How To Charge For Creative Work — The Futur](https://thefutur.com/watch/how-to-charge-for-creative-work-sales-masterclass) · أشهر شرح لتسعير الشغل الإبداعي.
+- 🟡 🎬 [Pricing Design Work & Creativity](https://www.youtube.com/watch?v=RKXZ7t_RiOE) · فيديو كامل عن التسعير.
+- 🟡 🎬 [How to Price Web Design Services](https://www.youtube.com/watch?v=rkSRY070IjI) · 15 د · خاص بمجال الويب.
+- 🟡 🎬 [Freelance Web Design Pricing](https://www.youtube.com/watch?v=EP9vA8Za97I) · 12 د · زاوية تانية لنفس السؤال.
+- 🌐 [تسعير الخدمات — أكاديمية حسوب](https://academy.hsoub.com/freelance/finance/%D8%A3%D9%8A%D9%87%D9%85%D8%A7-%D8%A3%D9%81%D8%B6%D9%84%D8%9F-%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1-%D8%A8%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A3%D9%85-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%B3%D8%B9%D8%B1-%D9%84%D9%83%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%9F-r159/) · بالعربي.
+
+### 9.3 Proposals & contracts
+*العرض بيبيع، والعقد بيحميك من اتساع النطاق.*
+
+- 🟢 🎬 [How to Write Proposals That Get Responses](https://www.youtube.com/watch?v=4-_SlgJMOjA) · 12 د · عرض بيع بيجيب رد.
+- 🟡 🎬 [Why Your Proposals Get Zero Replies](https://www.youtube.com/watch?v=b_nK10-iAnU) · 10 د · أخطاء شائعة.
+- 🟡 📝 [Contract Creator — Freelancers Union](https://freelancersunion.org/contract/) · قالب عقد مجاني أونلاين.
+- 🟡 📝 [Freelance Contract Guide + Free Template](https://www.plutio.com/freelancer-magazine/freelance-contracts) · البنود اللي لازم تكون في العقد.
+- 🟡 📝 [Freelancers Union — resources](https://www.freelancersunion.org/) · عقود، تسعير، فوترة، تأمين.
+
+### 9.4 Getting clients
+*العملاء مش بيتصلوا، بيتشافوا.*
+
+- 🟢 🎬 [How to Get Your First Customers — YC](https://www.youtube.com/watch?v=hyYCn_kAngI) · 25 د · أول 10 عملاء.
+- 🟡 🎬 [How To Attract New Customers — The Futur](https://thefutur.com/watch/attract-new-customers-freelance-business) · جلب عملاء للخدمات.
+- 🟡 🎓 [Inbound Sales — HubSpot](https://academy.hubspot.com/courses/inbound-sales) · منهجية كاملة للتواصل والمتابعة.
+
+### 9.5 Keeping clients
+*العميل القديم أرخص من الجديد بخمس مرات.*
+
+- 🟢 🎬 [Why Your Clients Go Silent (And How to Fix It)](https://www.youtube.com/watch?v=WqnUG1aZ5aQ) · 10 د · مشكلة كل فريلانسر.
+- 🟡 🎬 [The Client Communication Secret Top Creatives Use](https://www.youtube.com/watch?v=wqeuDMJ7vpU) · 12 د · التواصل اللي بيخلي العميل يفضل.
+- 🟡 📘 [SBA Business Guide](https://www.sba.gov/business-guide) · دليل حكومي مجاني لإدارة مشروع صغير.
+- 🌐 [بزنس بالعربي (بودكاست)](https://www.youtube.com/playlist?list=PLK6R01zBa3vJKurhwVvRhjQxpC60jrSO3) · تجارب شركات عربية حقيقية.
+- 🌐 [خمسة بيزنس (بودكاست)](https://www.youtube.com/@khamsabusiness) · بزنس عربي بأسلوب بسيط.
+
+---
+
+## 10. Data in business
+**الداتا في البزنس** · ⏱️ 3–4 ساعات
+
+> مكانك كشخص تقني: تقيس، تفسّر، وتقرر.
+
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 10.1 تحليلات الموقع | تحط GA4 وتقرا الأرقام |
+| 10.2 اللوحات | لوحة واحدة بتتقرا في دقيقة |
+| 10.3 التفكير بالأرقام | تقرير شهري تبيعه كخدمة |
+
+### 10.1 Web analytics
+*الرقم اللي بيفيدك مش الرقم اللي بيطمنك.*
+
+- 🟢 🎬 [Google Analytics Tutorials series](https://www.youtube.com/watch?v=oJx9DpXtmAE) · سلسلة رسمية قصيرة من جوجل.
+- 🟡 🎓 [Analytics Academy (GA4)](https://analytics.google.com/analytics/academy/) · كورسات جوجل الرسمية مجاناً.
+- 🟡 📝 [GA4 video series — Google support](https://support.google.com/analytics/answer/13284728?hl=en) · فيديوهات مرتبة بالمواضيع.
+
+### 10.2 Dashboards
+*صفحة واحدة بتجاوب على السؤال اللي بيتكرر.*
+
+- 🟢 🎬 [Get Started with Looker Studio in 15 Minutes](https://www.youtube.com/watch?v=lturMFtmIsI) · 15 د · أسرع بداية.
+- 🟡 🎬 [Looker Studio Tutorial for Beginners](https://www.youtube.com/watch?v=bAHcpYRPIvs) · 40 د · أعمق شوية.
+- 🟡 🎬 [Power BI Full Course for Beginners](https://www.youtube.com/watch?v=Dk25lwdTKow) · لو الشركة بتستخدم مايكروسوفت.
+- 🟡 🎓 [Microsoft Learn — Power BI training](https://learn.microsoft.com/en-us/training/browse/?products=power-bi) · مسارات مجانية رسمية.
+- 🛠️ [Looker Studio](https://lookerstudio.google.com/) · الأداة نفسها، مجانية بالكامل.
+
+### 10.3 Thinking with data
+*السؤال الأول، الأداة بعدين.*
+
+- 🟡 📘 [15.071 The Analytics Edge — MIT OCW](https://ocw.mit.edu/courses/15-071-the-analytics-edge-spring-2017/) · حالات حقيقية.
+- 🟡 🎬 [Power BI for Data Analytics — Full Course](https://www.youtube.com/watch?v=FwjaHCVNBWA) · كورس كامل مجاني.
+- 🟡 📝 [McKinsey Explainers](https://www.mckinsey.com/featured-insights/mckinsey-explainers) · إزاي تنفيذيو البزنس بيفكروا في الأرقام.
+
+---
+
+## 11. Business language
+**لغة البزنس** · ⏱️ مستمر
+
+> تفهم الاجتماع، وتسأل سؤال صح، وتتكلم من غير ما تحس إنك غريب.
+
+| الموضوع | هتعمل إيه بعدها |
+|---|---|
+| 11.1 المصطلحات | تشرح 5 مصطلحات في دقيقة كل واحد |
+| 11.2 إنجليزي البزنس | تشارك في اجتماع بالإنجليزي |
+| 11.3 القراءة | تقرا مقال بزنس وتطلع منه بفكرة |
+
+### 11.1 Vocabulary
+*المصطلحات قليلة، بس بتتقال بسرعة.*
+
+- 🟢 📝 [Investopedia — Financial Terms Dictionary](https://www.investopedia.com/financial-term-dictionary-4769738) · أشهر قاموس مالي مجاني.
+- 🟡 📝 [Corporate Finance Institute — Resources](https://corporatefinanceinstitute.com/resources/) · شرح مصطلحات وقوالب بجمل قصيرة.
+- 🟡 📝 [McKinsey Explainers](https://www.mckinsey.com/featured-insights/mckinsey-explainers) · تعريف المفاهيم بلغة تنفيذية.
+- 🌐 [مصطلحات تجارية بالإنجليزية](https://www.youtube.com/watch?v=9Ip0CfpOOxM) · فيديو عربي للمصطلحات.
+- 📝 [جدول المصطلحات تحت](#business-vocabulary-36-terms) · 36 مصطلح في صفحة واحدة.
+
+### 11.2 Business English
+*جمل جاهزة بتفرق أكتر من كلمات مفردة.*
+
+- 🟢 🎬 [Professional English Vocabulary: Meetings](https://www.youtube.com/watch?v=oBq-7_-LwIs) · 15 د · كلام الاجتماعات.
+- 🟡 🎬 [41 Phrases For Leading A Business Meeting](https://www.youtube.com/watch?v=cdq6onYgtSg) · 20 د · عبارات جاهزة.
+- 🟡 📝 [Business English — British Council](https://learnenglish.britishcouncil.org/business-english) · دروس مجانية بمستويات.
+- 🎧 [Business English Pod](https://www.businessenglishpod.com/) · دروس صوتية مجانية للمكالمات والاجتماعات.
+- 🌐 [English for Marketing بالعربي](https://www.youtube.com/watch?v=p1bKAJi3OXw) · مصطلحات التسويق بالإنجليزي مشروحة بالعربي.
+
+### 11.3 Reading business writing
+*مقال في الأسبوع أغلى من 10 فيديوهات.*
+
+- 🟢 📝 [Paul Graham — Essays](https://paulgraham.com/articles.html) · مقالات مجانية عن الشركات والتفكير.
+- 🟡 🎬 [Stanford eCorner](https://ecorner.stanford.edu/) · محاضرات رواد أعمال حقيقيين.
+- 🟡 📝 [YC Startup Library](https://www.ycombinator.com/library) · مكتبة محاضرات ونصوص مجانية.
+
+---
+
+## Projects (do these)
+
+| # | المشروع | الوقت | بيثبت إيه |
+|---|---------|-------|-----------|
+| 1 | 🏢 **تشريح شركة**: صفحة عن شركة حقيقية (العميل، القيمة، إزاي بتكسب، أكبر خطر) | ساعتين | إنك فهمت مرحلة 1 و2 |
+| 2 | 📦 **باكدجاتك**: 3 باكدجات بأسعار ونطاق و«مش داخل» | 3 ساعات | إنك عرفت تسعّر |
+| 3 | 📄 **عرض بيع حقيقي**: ديمو + عرض صفحتين لمحل حقيقي | 3 ساعات | إنك تعرف تبيع |
+| 4 | 📊 **لوحة أرقام**: GA4 + Looker Studio + قالب تقرير شهري | 3 ساعات | إنك تعرف تقيس وتبيع الخدمة |
+| 5 | 📚 **قراءة أسبوعية**: مقال Paul Graham أو محاضرة eCorner + 3 سطور | ساعة/أسبوع | إنك بتفكر بزنس |
+
+---
+
+## 6-week plan
+
+| الأسبوع | المراحل | الناتج |
+|---|---|---|
+| 1 | 1 + مشروع 1 | صفحة تشريح شركة |
+| 2 | 2 + 3 (أول نص) | جملة تموضع + عرض |
+| 3 | 3 (الباقي) + 4 | سيكوينس رسائل جاهزة |
+| 4 | 9 كاملة + مشروع 2 و3 | باكدجات + عرض بيع |
+| 5 | 6 + حساب سعرك | P&L شخصي ونقطة تعادل |
+| 6 | 5 + 7 + 8 + مشروع 4 | عملية تسليم + لوحة أرقام |
+
+---
+
+## Business vocabulary (36 terms)
+
+| المصطلح | معناه | بيتقال فين |
+|---|---|---|
 | Revenue | الإيراد قبل أي خصم | أي اجتماع فلوس |
 | COGS | التكلفة المباشرة لتقديم الخدمة | التسعير والهامش |
-| Gross margin | الهامش الإجمالي = (الإيراد − COGS) ÷ الإيراد | مناقشة الربحية |
-| Net profit | الربح الصافي بعد كل المصاريف | نهاية الشهر |
+| Gross margin | (الإيراد − COGS) ÷ الإيراد | مناقشة الربحية |
+| Net profit | الربح بعد كل المصاريف | نهاية الشهر |
+| P&L | قائمة الأرباح والخسائر | التقارير المالية |
+| Balance sheet | الميزانية: الأصول والالتزامات | التقارير المالية |
 | Cash flow | الحركة النقدية الفعلية | أزمة السيولة |
 | Runway | قد إيه تقدر تكمل بمصاريفك الحالية | الشركات الناشئة |
 | Break-even | نقطة التعادل: مبيعات تغطي التكاليف | التسعير |
-| Unit economics | ربح الوحدة الواحدة | تقييم جدوى أي خدمة |
+| Unit economics | ربح الوحدة الواحدة (مشروع أو عميل) | تقييم أي خدمة |
 | CAC | تكلفة اكتساب عميل | التسويق |
 | LTV | قيمة العميل على مدار التعامل | التسويق والاحتفاظ |
 | Churn | نسبة العملاء اللي بيسيبوا | الاشتراكات |
 | MRR | الإيراد الشهري المتكرر | الاشتراكات |
 | Pipeline | خط الصفقات المحتملة | البيع |
-| Lead / Qualified lead | عميل محتمل / محتمل جاهز | البيع |
+| Lead | عميل محتمل لسه مش جاهز | البيع |
+| Qualified lead | محتمل جاهز يسمع عرض | البيع |
 | Discovery call | مكالمة استكشاف المشكلة | البيع |
 | Objection | اعتراض العميل | البيع |
 | BATNA | بديلك لو الصفقة فشلت | التفاوض |
 | ICP | العميل المثالي | التسويق |
-| Positioning | التموضع في ذهن العميل | الاستراتيجية |
-| TAM / SAM / SOM | حجم السوق الكلي/المتاح/اللي توصله | الاستراتيجية |
+| Positioning | مكانك في ذهن العميل | الاستراتيجية |
+| TAM / SAM / SOM | السوق الكلي / المتاح / اللي توصله | الاستراتيجية |
 | MVP | أصغر نسخة تنفع | المنتج |
 | Product-market fit | توافق المنتج مع السوق | المنتج |
 | North star metric | المقياس اللي بيلخص القيمة | المنتج |
 | KPI | مؤشر أداء | أي اجتماع |
 | OKR | أهداف ونتائج محددة | الشركات الكبيرة |
-| Scope creep | اتساع النطاق بدون اتفاق | إدارة المشاريع |
+| Scope creep | اتساع النطاق من غير اتفاق | إدارة المشاريع |
 | Milestone | مرحلة تسليم | إدارة المشاريع |
 | SLA | اتفاق مستوى الخدمة | العمليات |
 | SOW | وصف نطاق العمل | العقود |
 | Retainer | اشتراك شهري مقابل خدمة مستمرة | الشغل الحر |
 | Net 30 | سداد الفاتورة في 30 يوم | الفواتير |
 | Stakeholder | أي حد له مصلحة في القرار | الاجتماعات |
+| Gross vs net | الإجمالي مقابل الصافي | الفواتير والرواتب |
 
 ---
 
-# مشاريع عملية (اعملها بالترتيب)
+## Arabic sources
 
-**1. تشريح شركة (ساعتين).** اختار شركة تعرفها واكتب صفحة: العميل، القيمة، إزاي بتكسب، أهم تكلفة، أكبر خطر عليها. لو مش عارف تجاوب، يبقى دي فرصتك ترجع لمرحلة 1.
+القسم ده مش ملحق. لو الإنجليزي بيتعبك، ابدأ من هنا وارجع للإنجليزي للمراجع الأكاديمية بس.
 
-**2. باكدجاتك (3 ساعات).** حدد شريحة واحدة واعمل 3 باكدجات بأسعار ومدد ونطاق واضح. اكتب في كل باكدج "مش داخل" صراحة. ده هيوفر عليك 80% من مشاكل العملاء.
+### 🎓 أساسيات وريادة أعمال
 
-**3. عرض بيع حقيقي (3 ساعات).** خد شريحة من الباكدجات، واختار محل حقيقي، واعمل له ديمو، واكتب عرض بيع صفحتين: مشكلته، الحل، المدة، السعر، التعديلات. ده التمرين اللي بيحوّل المعرفة لفلوس.
+| المصدر | بيدي إيه |
+|---|---|
+| [إدراك](https://www.edraak.org/) | أكبر مكتبة دورات بزنس بالعربي، مجاناً |
+| [ريادة الأعمال (ENT101) — إدراك](https://www.edraak.org/programs/course-v1:MITx+ENT101+2015/) | مساق كامل من الفكرة لأول عميل |
+| [أساسيات إدارة الأعمال — رواق](https://www.rwaq.org/courses/business-management01) | مدخل منظم لإدارة الأعمال |
+| [منصة معارف](https://www.m3aarf.com/) | دورات إدارة ومحاسبة وتسويق |
 
-**4. لوحة أرقام (3 ساعات).** GA4 + Looker Studio على موقع واحد، وقالب تقرير شهري. ده منتج تبيعه لوحده.
+### 📣 تسويق
 
-**5. قراءة شركة (ساعة كل أسبوع).** مقال Paul Graham أو محاضرة eCorner، واكتب 3 سطور: الفكرة، ومثال من شغلك، وإيه اللي هتعمله غير كده.
+| المصدر | بيدي إيه |
+|---|---|
+| [التسويق الرقمي و SEO — إدراك](https://courses.edraak.org/courses/course-v1:Google+SEO+2019SP/course/) | مساق بالتعاون مع جوجل |
+| [التسويق الإلكتروني — رواق](https://rwaq.org/course/course-v1-edrakk-e101-2026/) | إدارة الحملات المدفوعة |
+| [كورس ديجيتال ماركتنج — عماد محمد](https://emadmohamed.com/%d9%83%d9%88%d8%b1%d8%b3-%d8%af%d9%8a%d8%ac%d9%8a%d8%aa%d8%a7%d9%84-%d9%85%d8%a7%d8%b1%d9%83%d8%aa%d9%8a%d9%86%d8%ac-%d8%a8%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/) | كورس عربي كامل مجاني |
 
----
+### 💰 محاسبة وتمويل
 
-# التحضير للأسئلة والاجتماعات
+| المصدر | بيدي إيه |
+|---|---|
+| [المحاسبة المالية (AFM101) — إدراك](https://courses.edraak.org/courses/course-v1:edraak+AFM101+T4_2019/course/) | أساسيات المحاسبة والتحليل المالي |
+| [محاسبة لغير المحاسبين](https://mohasabe.com/courses/%d8%af%d9%88%d8%b1%d8%a9-%d9%85%d8%ad%d8%a7%d8%b3%d8%a8%d8%a9-%d9%84%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%b3%d8%a8%d9%8a%d9%86/) | دورة عربية للمبتدئين |
+| [أساسيات المحاسبة — معارف](https://www.m3aarf.com/certificate/24384/) | شرح طويل ومنظم |
 
-أسئلة بتتسأل في أي مقابلة أو اجتماع بزنس، وإزاي تجاوب من غير حفظ:
+### 📋 إدارة مشاريع
 
-1. **"احكيلي عن نفسك"** — 3 جمل: إنت مين تقنياً، عملت إيه، وبتبيع إيه دلوقتي.
-2. **"إيه اللي بيميزك؟"** — شريحة + نتيجة + دليل (مشروع أو رقم)، مش صفات.
-3. **"إزاي بتسعّر شغلك؟"** — قيمة + نطاق + مدة، مش سعر عشوائي.
-4. **"إزاي بتقيس نجاح المشروع؟"** — مقياس واحد قبل البدء ومقياس بعده.
-5. **"إيه اللي تعرفه عن الشركة؟"** — منتجها، عميلها، ومين منافسها. 3 جمل كفاية.
-6. **"إيه أكبر خطر في المشروع ده؟"** — سمّي خطر واحد حقيقي وخطة التعامل معاه.
-7. **"ليه السعر ده؟"** — تكلفتك + قيمة النتيجة للعميل + بدائل السوق.
-8. **"إزاي بتتعامل مع تأخير أو تغيير في النطاق؟"** — عملية مكتوبة، مش مرونة مفتوحة.
+| المصدر | بيدي إيه |
+|---|---|
+| [إدارة المشاريع (PMP) — رواق](https://www.rwaq.org/courses/pmp3) | مسار إدارة مشاريع بالعربي |
+| [كورس PMP بالعربي — يوتيوب](https://www.youtube.com/watch?v=wFDZ52MoGd8) | محاضرات مجانية من البداية |
 
----
+### 💼 عمل حر وتسعير
 
-# خطة 6 أسابيع (5–7 ساعات أسبوعياً)
+| المصدر | بيدي إيه |
+|---|---|
+| [تسعير الخدمات — أكاديمية حسوب](https://academy.hsoub.com/freelance/finance/%D8%A3%D9%8A%D9%87%D9%85%D8%A7-%D8%A3%D9%81%D8%B6%D9%84%D8%9F-%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1-%D8%A8%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A3%D9%85-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%B3%D8%B9%D8%B1-%D9%84%D9%83%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%9F-r159/) | إزاي تسعّر خدماتك |
+| [موسوعة حسوب](https://wiki.hsoub.com/) | مرجع تقني عربي مجاني للعروض والاتفاقيات |
 
-| الأسبوع | الشغل |
-|---------|-------|
-| 1 | مرحلة 1 + مشروع "تشريح شركة" |
-| 2 | مرحلة 2 + مرحلة 3 (أول نصف) |
-| 3 | مرحلة 3 (الباقي) + مرحلة 4 + سيكوينس الرسائل |
-| 4 | مرحلة 9 كاملة + الباكدجات وعرض البيع |
-| 5 | مرحلة 6 (المحاسبة) + حساب تسعيرك الحقيقي |
-| 6 | مرحلة 5 + 7 + 8 + لوحة الأرقام، ومرحلة 10 و11 مستمرين |
+### 🎧 بودكاست بزنس بالعربي
 
----
-
-# المصادر العربية
-
-القسم ده مش ملحق، ده نص الخريطة. لو الإنجليزي بيتعبك، ابدأ من هنا وارجع للإنجليزي للمصادر الأكاديمية بس.
-
-## أساسيات البزنس وريادة الأعمال
-- **إدراك (Edraak)** — منصة عربية مجانية، أكبر مكتبة دورات بزنس بالعربي، وشهاداتها متاحة مجاناً في معظم المساقات. https://www.edraak.org/
-- **إدراك: ريادة الأعمال (ENT101)** — مساق كامل بالعربي، من فكرة المشروع لأول عميل. https://www.edraak.org/programs/course-v1:MITx+ENT101+2015/
-- **رواق: أساسيات إدارة الأعمال** — مدخل منظم لإدارة الأعمال بالعربي. https://www.rwaq.org/courses/business-management01
-- **منصة معارف** — دورات عربية مجانية في الإدارة والمحاسبة والتسويق. https://www.m3aarf.com/
-
-## التسويق الرقمي
-- **إدراك: التسويق الرقمي (SEO والتحليل الرقمي)** — مساق بالعربي بالتعاون مع جوجل. https://courses.edraak.org/courses/course-v1:Google+SEO+2019SP/course/
-- **رواق: التسويق الإلكتروني وإدارة الحملات المدفوعة** — عملي ومباشر. https://rwaq.org/course/course-v1-edrakk-e101-2026/
-- **عماد محمد: كورس ديجيتال ماركتنج بالعربي** — كورس مجاني كامل بالعربي على يوتيوب. https://emadmohamed.com/%d9%83%d9%88%d8%b1%d8%b3-%d8%af%d9%8a%d8%ac%d9%8a%d8%aa%d8%a7%d9%84-%d9%85%d8%a7%d8%b1%d9%83%d8%aa%d9%8a%d9%86%d8%ac-%d8%a8%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a/
-
-## المحاسبة والتمويل
-- **إدراك: المحاسبة المالية (AFM101)** — أساسيات المحاسبة والتحليل المالي بالعربي. https://courses.edraak.org/courses/course-v1:edraak+AFM101+T4_2019/course/
-- **محاسبة لغير المحاسبين** — دورة مجانية بالعربي للمبتدئين. https://mohasabe.com/courses/%d8%af%d9%88%d8%b1%d8%a9-%d9%85%d8%ad%d8%a7%d8%b3%d8%a8%d8%a9-%d9%84%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%b3%d8%a8%d9%8a%d9%86/
-- **معارف: أساسيات المحاسبة لغير المحاسبين (أحمد دحان)** — شرح طويل ومنظم بالعربي. https://www.m3aarf.com/certificate/24384/
-
-## إدارة المشاريع
-- **رواق: إدارة المشاريع الاحترافية (PMP)** — مسار إدارة مشاريع بالعربي. https://www.rwaq.org/courses/pmp3
-- **كورس PMP بالعربي (يوتيوب)** — محاضرات مجانية بالعربي من البداية. https://www.youtube.com/watch?v=wFDZ52MoGd8
-
-## العمل الحر والتسعير
-- **أكاديمية حسوب: التسعير بالساعة أم لكل مشروع؟** — مقال عملي يجاوب على أشهر سؤال في الفريلانس. https://academy.hsoub.com/freelance/finance/%D8%A3%D9%8A%D9%87%D9%85%D8%A7-%D8%A3%D9%81%D8%B6%D9%84%D8%9F-%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1-%D8%A8%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A3%D9%85-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%B3%D8%B9%D8%B1-%D9%84%D9%83%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%9F-r159/
-- **موسوعة حسوب** — مرجع تقني عربي مجاني، مفيد في صياغة العروض والاتفاقيات. https://wiki.hsoub.com/
-
-## بودكاست بزنس بالعربي (للأذن، مش للقراية)
-- **بزنس بالعربي** — حلقات عن شركات وتجارب عربية حقيقية. https://www.youtube.com/playlist?list=PLK6R01zBa3vJKurhwVvRhjQxpC60jrSO3
-- **خمسة بيزنس** — بودكاست بزنس عربي بأسلوب بسيط. https://www.youtube.com/@khamsabusiness
+| المصدر | بيدي إيه |
+|---|---|
+| [بزنس بالعربي](https://www.youtube.com/playlist?list=PLK6R01zBa3vJKurhwVvRhjQxpC60jrSO3) | حلقات عن شركات عربية حقيقية |
+| [خمسة بيزنس](https://www.youtube.com/@khamsabusiness) | بزنس بأسلوب بسيط |
 
 ---
 
-## ملاحظات
+## Notes
 
-- كل اللينكات هنا مجانية بالكامل ومش محتاجة كارت. اتفحصت كلها في ديسمبر 2026.
-- في مصادر بتقدم شهادة مجانية (HubSpot, إدراك, Saylor) وفي مصادر الشهادة فيها اختياري بفلوس (زي بعض منصات الاختبارات). المادة نفسها مجانية في كل الحالات.
-- لو لينك وقع، ابحث باسم الكورس، متحاولش تدفع لحاجة كانت مجانية.
-- الترتيب مقترح مش إلزامي: الأساسيات (1 و6) هي اللي بتفرق أكتر في أي محادثة بزنس، والباقي بيتبني عليها.
+- كل اللينكات مجانية بالكامل ومش محتاجة كارت. اتفحصت كلها في ديسمبر 2026.
+- بعض المنصات (زي إدراك ومعارف) المادة مجانية والشهادة اختيارية بفلوس. المادة نفسها مجانية في كل الحالات.
+- لو لينك وقع، ابحث باسم الكورس. متدفعش لحاجة كانت مجانية.
+- الترتيب مقترح مش إلزامي: المرحلتين 1 و6 هما اللي بيفرقوا أكتر في أي محادثة بزنس.
+- لو عندك اقتراح مصدر مجاني أحسن، افتح Issue.
