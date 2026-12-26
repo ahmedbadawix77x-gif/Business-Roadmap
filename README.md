@@ -247,7 +247,6 @@
 - **The Futur, Pricing Design Work** — فيديو كامل عن التسعير النفسي والعملي. https://www.youtube.com/watch?v=RKXZ7t_RiOE
 - **The Futur, 3 Steps To Get New Customers** — جلب العملاء للخدمات الإبداعية. https://thefutur.com/watch/3-steps-to-get-new-customers-masterclass
 - **The Futur (YouTube channel)** — مكتبة كبيرة مجانية عن البزنس والتصميم. https://www.youtube.com/@thefutur
-- **Bonsai, Freelance Proposal Template** — قوالب عرض بيع مجانية قابلة للتعديل. https://www.hellobonsai.com/proposal-template/freelance · https://www.hellobonsai.com/templates/proposals
 - **Open University, Starting your small business** — من الفكرة للتسجيل والمصاريف. https://www.open.edu/openlearn/money-management/starting-your-small-business
 - **Open University, Entrepreneurship: from ideas to reality** — من الفكرة لأول عميل. https://www.open.edu/openlearn/money-business/entrepreneurship-ideas-reality/
 - **SCORE** — إرشاد وورش مجانية لأصحاب المشاريع الصغيرة (منظمة أمريكية، لكن المادة والأدوات مفيدة عالمياً). https://www.score.org/
